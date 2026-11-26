@@ -1,0 +1,99 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #edf1eb;
+  background: #111410;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 24px 16px;
+}
+
+main {
+  width: min(100%, 408px);
+  padding: clamp(24px, 6vw, 34px);
+  background: #191d18;
+  border: 1px solid #30372d;
+  border-radius: 24px;
+}
+
+.mark {
+  display: grid;
+  grid-template-columns: repeat(2, 8px);
+  gap: 3px;
+  place-content: center;
+  width: 40px;
+  height: 40px;
+  background: #2a3825;
+  color: #b9f5a4;
+  border-radius: 12px;
+}
+
+.mark i { height: 8px; border: 2px solid; border-radius: 2px; }
+.mark i:last-child { width: 5px; height: 5px; background: currentColor; }
+
+h1 {
+  margin: 14px 0 28px;
+  font-size: 1.875rem;
+  letter-spacing: -0.055em;
+  line-height: 1.1;
+}
+
+form, #result { display: grid; gap: 10px; }
+label { font-size: 0.875rem; font-weight: 600; }
+
+input, button {
+  width: 100%;
+  min-height: 48px;
+  font: inherit;
+  border-radius: 10px;
+}
+
+input {
+  color: inherit;
+  padding: 0 12px;
+  border: 1px solid #465042;
+  background: #131612;
+}
+
+input::placeholder { color: #9da699; }
+input[aria-invalid="true"] { border-color: #ffad9d; }
+
+button {
+  background: #b9f5a4;
+  border: 1px solid transparent;
+  color: #182815;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover { background: #d0ffbf; }
+:focus-visible { outline: 2px solid #b9f5a4; outline-offset: 3px; }
+
+#error { color: #ffad9d; font-size: 0.875rem; margin: 0; }
+
+#result {
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid #30372d;
+}
+
+canvas {
+  display: block;
+  width: min(100%, 212px);
+  height: auto;
+  margin: 0 auto 4px;
+  image-rendering: pixelated;
+}
+
+#download { color: inherit; background: transparent; border-color: #465042; }
+#download:hover { background: #283126; }
+
+.privacy { margin: 16px 0 0; color: #afb8ac; font-size: 0.8125rem; }

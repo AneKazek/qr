@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>QR Generator</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./vendor/qrcodegen.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main>
+    <div class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <h1>QR Generator</h1>
+    <form id="generator" autocomplete="off" novalidate>
+      <label for="link">Link</label>
+      <input id="link" type="text" inputmode="url" spellcheck="false" autocapitalize="off" placeholder="https://contoh.com" aria-describedby="error" required>
+      <p id="error" role="alert" hidden></p>
+      <button type="submit">Buat QR</button>
+    </form>
+    <section id="result" aria-label="Hasil QR" hidden>
+      <canvas id="qr" role="img" aria-label="Kode QR untuk link yang dimasukkan"></canvas>
+      <button id="download" type="button">Unduh PNG</button>
+    </section>
+    <p class="privacy">Diproses di browser. Link tidak disimpan.</p>
+  </main>
+</body>
+</html>
